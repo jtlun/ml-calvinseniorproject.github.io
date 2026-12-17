@@ -1,4 +1,4 @@
-body, h1, h2, p, ul, li {
+body, h1, h2, h3, p, ul, li {
   margin: 0;
   padding: 0;
 }
@@ -10,16 +10,31 @@ body {
 }
 
 header {
-  background-color: #333;
+  background-color: #bbb;
   padding: 20px;
 }
 
 h1 {
-  color: #fff
+  color: #000;
   font-size: 28px;
   margin-bottom: 10px;
 }
 
 nav ul {
   list-style: none;
+}
+
+.parent {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+}
+
+.child {
+  max-width: 70vh;
+  text-align: justify;
+}
+
+p {
+  text-indent: 30px;
 }
